@@ -11,14 +11,14 @@ from sklearn.preprocessing import StandardScaler
 
 # ================== SETUP ==================
 driver = webdriver.Chrome()
-wait = WebDriverWait(driver, 20)
+wait = WebDriverWait(driver, 10)
 
 links = [
-    "https://www.google.com/maps/search/wisata+hiburan+Malang"
+    "https://www.google.com/maps/search/wisata+gunung++batu+malang"
 ]
 
 data = []
-max_data_per_link = 27
+max_data_per_link = 20
 
 # ================== HELPER ==================
 def safe_text(xpath):
@@ -189,7 +189,7 @@ df["spot_instagramable_foto_review"] = df[
 
 # ================== SIMPAN EXCEL ==================
 df.to_excel(
-    "Clustering_Spot_Instagramable_Kuliner_Malang.xlsx",
+    "Clustering_Spot_Instagramable_Wisata_Malang.xlsx",
     index=False
 )
 
